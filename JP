@@ -1,0 +1,41 @@
+cont=0
+
+nome=str(input("digite seu nome:"))
+peso=float(input("digite seu peso: "))
+altura=float(input("digite sua altura: "))
+escolha=int(input("""      
+                  escolha um número
+                  especialidades:
+                1=fisica de particula
+                2= fisico termonuclear
+                3= manutenção
+                4= médico
+                5= analista
+                """))
+
+while cont<=5:
+    cont+=1
+
+    if escolha==1:
+        print("diriga-se a sala 525!")
+    if cont >=5:
+        break
+    
+    if escolha < 1 or escolha > 5:
+        print("⛔ Número fora do intervalo! Tente entre 1 e 10.")
+        continue  # pula para a próxima tentativa sem contar como erro
+
+    if escolha==2:
+        print("diriga-se para a sala de unidade de combustão!")
+        
+    elif escolha==3:
+        print("diriga-se a sala de reparos!")
+    
+    elif escolha==4:
+        print(("diriga-se a enfermaria!"))
+    else:
+        print("diriga-se a sala de TI")
+    break
+
+
+# random é um módulo, não uma função nem um método.
